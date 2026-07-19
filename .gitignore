@@ -225,3 +225,7 @@ output/*
 
 # Golden-file snapshot (generated on first test run; not committed)
 tests/fixtures/CV_Test_1_golden.xml
+
+# Local agent/tool config (not project source)
+.agents/
+.claude/
